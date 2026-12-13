@@ -88,41 +88,41 @@
       "date": "2026-11-20",
       "session": "POST_MARKET",
       "is_settlement_day": false,
-      "data_quality": "PARTIAL_VERIFIED",
+      "data_quality": "VERIFIED",
       "rates": {
-        "us10y_yield_pct": null,
-        "us10y_daily_change_bps": null
+        "us10y_yield_pct": 4.92,
+        "us10y_daily_change_bps": -12
       },
       "fx": {
-        "usd_twd_close": null,
-        "usd_twd_change_cents": null
+        "usd_twd_close": 32.936,
+        "usd_twd_change_cents": -0.6
       },
       "institutional_flows": {
-        "foreign_spot_net_twd_100m": null,
-        "foreign_spot_streak_days": null,
-        "foreign_tx_net_oi_contracts": null,
-        "foreign_tx_oi_daily_change": null,
-        "futures_spot_basis_pts": null
+        "foreign_spot_net_twd_100m": -95.11,
+        "foreign_spot_streak_days": -5,
+        "foreign_tx_net_oi_contracts": -97863,
+        "foreign_tx_oi_daily_change": 1356,
+        "futures_spot_basis_pts": -233.29
       },
       "credit_and_breadth": {
-        "margin_balance_twd_100m": null,
-        "margin_daily_change_twd_100m": null,
-        "margin_weekly_change_twd_100m": null,
-        "total_limit_down_stocks": 284,
-        "taiex_turnover_twd_100m": null
+        "margin_balance_twd_100m": 4352.27,
+        "margin_daily_change_twd_100m": -491.41,
+        "margin_weekly_change_twd_100m": -892.71,
+        "total_limit_down_stocks": 365,
+        "taiex_turnover_twd_100m": 9353.1
       },
       "key_levels": {
-        "taiex_close": 36033.0,
-        "taiex_change_pts": -2393.0,
+        "taiex_close": 36033.29,
+        "taiex_change_pts": -2393.6,
         "taiex_change_pct": -6.23,
-        "taiex_high": null,
-        "taiex_low": null,
-        "tsmc_2330_close": null,
-        "tsmc_2330_change_twd": null
+        "taiex_high": 37646.13,
+        "taiex_low": 35738.68,
+        "tsmc_2330_close": 2000.0,
+        "tsmc_2330_change_twd": -100.0
       },
       "notes": {
-        "daily_structure_summary": "單日重挫2,393點（-6.23%）收36,033點、單週大跌7,641點，284檔跌停，外資減碼與斷頭賣壓湧現",
-        "next_day_trigger_playbook": "觀察11/23起全面禁止平盤以下放空與11/24維持率下限調降至120%後的籌碼變化"
+        "daily_structure_summary": "重挫2,393.6點（-6.23%）收36,033.29、週線-7,641點；上市櫃跌停365、融資單日-491.41億至4,352.27億、外資現貨連5賣且TX淨空97,863口",
+        "next_day_trigger_playbook": "觀察禁空令與融資維持率調降後之斷頭是否收斂；守穩35,738.68且TX淨空續縮→止跌觀察，跌破則續壓"
       }
     },
     {
