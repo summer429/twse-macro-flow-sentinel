@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-16",
+  "session": "POST_MARKET",
+  "is_settlement_day": false,
+  "data_quality": "VERIFIED",
+  "rates": {
+    "us10y_yield_pct": 5.12,
+    "us10y_daily_change_bps": -3
+  },
+  "fx": {
+    "usd_twd_close": 32.886,
+    "usd_twd_change_cents": 4.8
+  },
+  "institutional_flows": {
+    "foreign_spot_net_twd_100m": -701.89,
+    "foreign_spot_streak_days": -1,
+    "foreign_tx_net_oi_contracts": -96787,
+    "foreign_tx_oi_daily_change": 4083,
+    "futures_spot_basis_pts": -259.08
+  },
+  "credit_and_breadth": {
+    "margin_balance_twd_100m": 5244.98,
+    "margin_daily_change_twd_100m": -121.01,
+    "margin_weekly_change_twd_100m": -154.18,
+    "total_limit_down_stocks": 168,
+    "taiex_turnover_twd_100m": 9031.15
+  },
+  "key_levels": {
+    "taiex_close": 41040.08,
+    "taiex_change_pts": -2635.04,
+    "taiex_change_pct": -6.03,
+    "taiex_high": 43512.42,
+    "taiex_low": 41040.08,
+    "tsmc_2330_close": 2215.0,
+    "tsmc_2330_change_twd": -135.0
+  },
+  "notes": {
+    "daily_structure_summary": "開盤即最高、收盤即最低，重挫2,635.04點（-6.03%）收41,040.08；外資現貨-701.89億、TX淨空回補至96,787口、上市櫃跌停168、融資-121.01億至5,244.98億",
+    "next_day_trigger_playbook": "觀察外資現貨賣壓是否收斂、TX淨空能否續縮；守穩41,040且2330止跌→喘息，失守則往40K測試"
+  },
+  "_sources": {
+    "taiex_ohlc_turnover": "TWSE MI_INDEX / FMTQIK 20261116；開高低：開盤=最高 43,512.42、收盤=最低 41,040.08",
+    "tsmc_2330": "TWSE STOCK_DAY / MI_INDEX 20261116",
+    "foreign_spot": "TWSE BFI82U 外資及陸資(不含外資自營商) 20261116 = -70,189,212,163 元；連賣天數：前一交易日轉買後本日首度轉賣 → -1",
+    "foreign_tx_oi_basis": "期交所三大法人臺股期貨 2026/11/16 外資淨額 -96,787；日增 +4,083；近月結算 40,781 → 基差 40,781-41,040.08=-259.08",
+    "margin": "TWSE MI_MARGN 20261116 今日餘額 524,497,993 仟元、前日 536,598,906 仟元；週變化對 20261109 今日餘額 539,915,741 仟元",
+    "limit_down_tw_markets": "上市櫃合計公開報導 168（證交所上市股票跌停 83）",
+    "us10y": "U.S. Treasury Daily Treasury Par Yield Curve 2026-11-16 5.12；vs 2026-11-13 5.15 = -3 bp",
+    "usd_twd": "CBC NT$/US$ Closing Rate 2026/11/16 32.886；vs 11/13 32.838 = +4.8 分"
+  }
+}
