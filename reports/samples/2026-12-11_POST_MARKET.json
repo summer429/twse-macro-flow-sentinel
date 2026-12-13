@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11",
+  "session": "POST_MARKET",
+  "is_settlement_day": false,
+  "data_quality": "VERIFIED",
+  "rates": {
+    "us10y_yield_pct": 4.88,
+    "us10y_daily_change_bps": 7
+  },
+  "fx": {
+    "usd_twd_close": 33.096,
+    "usd_twd_change_cents": -8.8
+  },
+  "institutional_flows": {
+    "foreign_spot_net_twd_100m": -501.88,
+    "foreign_spot_streak_days": -6,
+    "foreign_tx_net_oi_contracts": -96653,
+    "foreign_tx_oi_daily_change": 3348,
+    "futures_spot_basis_pts": -260.39
+  },
+  "credit_and_breadth": {
+    "margin_balance_twd_100m": 4238.24,
+    "margin_daily_change_twd_100m": -95.79,
+    "margin_weekly_change_twd_100m": -131.57,
+    "total_limit_down_stocks": 138,
+    "taiex_turnover_twd_100m": 6135.0
+  },
+  "key_levels": {
+    "taiex_close": 36814.39,
+    "taiex_change_pts": -2065.73,
+    "taiex_change_pct": -5.31,
+    "taiex_high": 37758.85,
+    "taiex_low": 36743.82,
+    "tsmc_2330_close": 2010,
+    "tsmc_2330_change_twd": -100
+  },
+  "notes": {
+    "daily_structure_summary": "股匯雙殺重挫破底、融資單日大減去槓桿",
+    "next_day_trigger_playbook": "守穩 36,743 且台積電站穩 2,000 元、逆價差收斂 → 轉折觀察；跌破 36,743 → 續壓觀望"
+  }
+}
