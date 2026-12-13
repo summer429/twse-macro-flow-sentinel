@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-25",
+  "session": "POST_MARKET",
+  "is_settlement_day": false,
+  "data_quality": "VERIFIED",
+  "rates": {
+    "us10y_yield_pct": 4.85,
+    "us10y_daily_change_bps": -6
+  },
+  "fx": {
+    "usd_twd_close": 33.126,
+    "usd_twd_change_cents": 18.7
+  },
+  "institutional_flows": {
+    "foreign_spot_net_twd_100m": -1236.55,
+    "foreign_spot_streak_days": -8,
+    "foreign_tx_net_oi_contracts": -105709,
+    "foreign_tx_oi_daily_change": -2527,
+    "futures_spot_basis_pts": -72.43
+  },
+  "credit_and_breadth": {
+    "margin_balance_twd_100m": 4341.38,
+    "margin_daily_change_twd_100m": -193.67,
+    "margin_weekly_change_twd_100m": -738.89,
+    "total_limit_down_stocks": 100,
+    "taiex_turnover_twd_100m": 12297.62
+  },
+  "key_levels": {
+    "taiex_close": 38195.43,
+    "taiex_change_pts": -1926.92,
+    "taiex_change_pct": -4.8,
+    "taiex_high": 39983.91,
+    "taiex_low": 36681.9,
+    "tsmc_2330_close": 2150.0,
+    "tsmc_2330_change_twd": -80.0
+  },
+  "notes": {
+    "daily_structure_summary": "開盤即最高後下殺，重挫1,926.92點（-4.80%）收38,195.43；外資現貨連8賣-1,236.55億、TX淨空加碼至105,709口、逆價差-72.43；融資-193.67億至4,341.38億、上市櫃跌停100、USD/TWD收33.126",
+    "next_day_trigger_playbook": "觀察PCE後外資賣壓與TX淨空能否收斂；守穩36,681.9且2330站穩2,150→喘息，失守則續壓"
+  },
+  "_sources": {
+    "taiex_ohlc_turnover": "TWSE MI_INDEX / FMTQIK / MI_5MINS_HIST 20261125（開/高 39,983.91、低 36,681.90、收 38,195.43）",
+    "tsmc_2330": "TWSE STOCK_DAY / MI_INDEX 20261125",
+    "foreign_spot": "TWSE BFI82U 外資及陸資(不含外資自營商) 20261125 = -123,654,798,153 元；連賣：公開報導連 8 賣 → -8",
+    "foreign_tx_oi_basis": "永豐期貨／期交所：外資淨空 -105,709（日增空 2,527 → daily_change -2527）；近月結算 38,123 → 基差 -72.43",
+    "margin": "TWSE MI_MARGN 20261125 今日餘額 434,137,987 仟元；週變化對 20261118 今日餘額 508,026,570 仟元",
+    "limit_down_tw_markets": "上市櫃合計公開報導 100（證交所上市股票跌停 46）",
+    "us10y": "U.S. Treasury Daily Treasury Par Yield Curve 2026-11-25 4.85；vs 2026-11-24 4.91 = -6 bp",
+    "usd_twd": "CBC NT$/US$ Closing Rate 2026/11/25 33.126；vs 11/24 32.939 = +18.7 分"
+  }
+}
