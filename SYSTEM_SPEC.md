@@ -67,12 +67,13 @@
 
 ## 6. Agent 標準作業程序（SOP）
 
-1. 閱讀本規格書。
+1. 閱讀本規格書與 `docs/MODEL_ROUTING.md`（執行引擎切換；禁止旗艦日常化與模型心算）。
 2. 讀取 `data/market_history.json` 取得歷史時間序列與最近一筆基準紀錄。
-3. 執行 `python scripts/audit_market_history.py` 檢核缺漏欄位與區間累計變化。
+3. 執行 `py -3 scripts/audit_market_history.py`（或 `python`）檢核缺漏欄位與區間累計變化；報告中 `[AUDIT]` 區塊只引用腳本輸出。
 4. 依執行時段（`PRE_MARKET` / `POST_MARKET`）蒐集最新可查證公開數據；缺漏填 `null`。
-5. 套用 `reports/_template_trend_log.md` 產出結構分析報告（簡潔、無情緒渲染），標註風險燈號，歸檔至 `reports/YYYY-MM-DD_{SESSION}.md`。
+5. 套用 `reports/_template_trend_log.md` 產出結構分析報告（簡潔、無情緒渲染），標註風險燈號與「深度推理：否｜是（觸發：…）」，歸檔至 `reports/YYYY-MM-DD_{SESSION}.md`。
 6. 報告末尾附上完整單筆標準 JSON（含 `data_quality`），append 寫回 `data/market_history.json` 的 `records`（同日同時段則覆寫，勿重複插入）。
+7. 每日／每週勾選清單與自動化 Job 定義見 `docs/DAILY_CHECKLIST.md`。
 
 ## 7. 目錄結構
 
@@ -80,10 +81,14 @@
 twse-macro-flow-sentinel/
 ├── SYSTEM_SPEC.md
 ├── README.md
+├── docs/
+│   ├── MODEL_ROUTING.md      # 模型／Agent／腳本路由
+│   └── DAILY_CHECKLIST.md    # 每日待辦與自動化 Job
 ├── data/
 │   └── market_history.json
 ├── scripts/
-│   └── audit_market_history.py
+│   ├── audit_market_history.py
+│   └── check_deep_triggers.py   # T1–T7 深度推理觸發檢查
 └── reports/
     ├── _template_trend_log.md
     ├── samples/
