@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-19",
+  "session": "POST_MARKET",
+  "is_settlement_day": false,
+  "data_quality": "VERIFIED",
+  "rates": {
+    "us10y_yield_pct": 5.04,
+    "us10y_daily_change_bps": -3
+  },
+  "fx": {
+    "usd_twd_close": 32.942,
+    "usd_twd_change_cents": -0.5
+  },
+  "institutional_flows": {
+    "foreign_spot_net_twd_100m": -243.12,
+    "foreign_spot_streak_days": -4,
+    "foreign_tx_net_oi_contracts": -99219,
+    "foreign_tx_oi_daily_change": 219,
+    "futures_spot_basis_pts": 180.11
+  },
+  "credit_and_breadth": {
+    "margin_balance_twd_100m": 4843.68,
+    "margin_daily_change_twd_100m": -236.58,
+    "margin_weekly_change_twd_100m": -491.06,
+    "total_limit_down_stocks": 284,
+    "taiex_turnover_twd_100m": 9429.89
+  },
+  "key_levels": {
+    "taiex_close": 38426.89,
+    "taiex_change_pts": -1768.02,
+    "taiex_change_pct": -4.4,
+    "taiex_high": 40315.53,
+    "taiex_low": 38259.7,
+    "tsmc_2330_close": 2100.0,
+    "tsmc_2330_change_twd": -75.0
+  },
+  "notes": {
+    "daily_structure_summary": "重挫1,768.02點（-4.40%）收38,426.89；外資現貨連4賣收斂至-243.12億、TX淨空99,219口、正價差+180.11；融資單日-236.58億至4,843.68億、上市櫃跌停284",
+    "next_day_trigger_playbook": "觀察穩市措施上路後跌停能否收斂；守穩38,259.7且融資踩踏減緩→喘息，失守則續測更低"
+  },
+  "_sources": {
+    "taiex_ohlc_turnover": "TWSE MI_INDEX / FMTQIK / MI_5MINS_HIST 20261119（開 40,145.73、高 40,315.53、低 38,259.70、收 38,426.89）",
+    "tsmc_2330": "TWSE STOCK_DAY / MI_INDEX 20261119",
+    "foreign_spot": "TWSE BFI82U 外資及陸資(不含外資自營商) 20261119 = -24,312,208,731 元；連賣：公開報導連 4 賣 → -4",
+    "foreign_tx_oi_basis": "期交所／Acai／永豐期貨：外資淨空 -99,219（+219）；近月結算 38,607 → 基差 +180.11（正價差）",
+    "margin": "TWSE MI_MARGN 20261119 今日餘額 484,368,330 仟元；週變化對 20261112 今日餘額 533,474,629 仟元",
+    "limit_down_tw_markets": "上市櫃合計公開報導 284（證交所上市股票跌停 128）",
+    "us10y": "U.S. Treasury Daily Treasury Par Yield Curve 2026-11-19 5.04；vs 2026-11-18 5.07 = -3 bp",
+    "usd_twd": "CBC NT$/US$ Closing Rate 2026/11/19 32.942；vs 11/18 32.947 = -0.5 分"
+  }
+}
