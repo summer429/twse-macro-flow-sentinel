@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-11",
+  "session": "POST_MARKET",
+  "data_quality": "VERIFIED",
+  "deep_reasoning_recommended": true,
+  "deep_reasoning_label": "深度推理：是（觸發：T1, T2, T3, T4, T5, T6, T7）",
+  "triggered": [
+    {
+      "id": "T1",
+      "title": "利率錨點",
+      "detail": "us10y_yield_pct=4.88 >= 4.8",
+      "values": {
+        "us10y_yield_pct": 4.88,
+        "us10y_daily_change_bps": 7
+      }
+    },
+    {
+      "id": "T2",
+      "title": "匯率資金",
+      "detail": "usd_twd_close=33.096 >= 33.0",
+      "values": {
+        "usd_twd_close": 33.096,
+        "usd_twd_change_cents": -8.8
+      }
+    },
+    {
+      "id": "T3",
+      "title": "外資台指期淨空",
+      "detail": "foreign_tx_net_oi_contracts=-96653 <= -85000",
+      "values": {
+        "foreign_tx_net_oi_contracts": -96653
+      }
+    },
+    {
+      "id": "T4",
+      "title": "外資現貨連賣",
+      "detail": "foreign_spot_streak_days=-6 <= -5",
+      "values": {
+        "foreign_spot_streak_days": -6
+      }
+    },
+    {
+      "id": "T5",
+      "title": "兩市跌停家數",
+      "detail": "total_limit_down_stocks=138 >= 100",
+      "values": {
+        "total_limit_down_stocks": 138
+      }
+    },
+    {
+      "id": "T6",
+      "title": "融資單日大減",
+      "detail": "margin_daily_change_twd_100m=-95.79 <= -50.0",
+      "values": {
+        "margin_daily_change_twd_100m": -95.79
+      }
+    },
+    {
+      "id": "T7",
+      "title": "指數急跌或破底",
+      "detail": "taiex_change_pct=-5.31 <= -3.0",
+      "values": {
+        "taiex_change_pct": -5.31,
+        "taiex_close": 36814.39,
+        "taiex_low": 36743.82,
+        "prior_min_low": 35738.68
+      }
+    }
+  ],
+  "triggered_ids": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T7"
+  ],
+  "skipped": []
+}
