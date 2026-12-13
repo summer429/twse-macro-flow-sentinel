@@ -170,41 +170,41 @@
       "date": "2026-11-25",
       "session": "POST_MARKET",
       "is_settlement_day": false,
-      "data_quality": "PARTIAL_VERIFIED",
+      "data_quality": "VERIFIED",
       "rates": {
-        "us10y_yield_pct": null,
-        "us10y_daily_change_bps": null
+        "us10y_yield_pct": 4.85,
+        "us10y_daily_change_bps": -6
       },
       "fx": {
-        "usd_twd_close": null,
-        "usd_twd_change_cents": null
+        "usd_twd_close": 33.126,
+        "usd_twd_change_cents": 18.7
       },
       "institutional_flows": {
-        "foreign_spot_net_twd_100m": null,
-        "foreign_spot_streak_days": null,
-        "foreign_tx_net_oi_contracts": null,
-        "foreign_tx_oi_daily_change": null,
-        "futures_spot_basis_pts": null
+        "foreign_spot_net_twd_100m": -1236.55,
+        "foreign_spot_streak_days": -8,
+        "foreign_tx_net_oi_contracts": -105709,
+        "foreign_tx_oi_daily_change": -2527,
+        "futures_spot_basis_pts": -72.43
       },
       "credit_and_breadth": {
-        "margin_balance_twd_100m": null,
-        "margin_daily_change_twd_100m": -193.0,
-        "margin_weekly_change_twd_100m": null,
-        "total_limit_down_stocks": null,
-        "taiex_turnover_twd_100m": null
+        "margin_balance_twd_100m": 4341.38,
+        "margin_daily_change_twd_100m": -193.67,
+        "margin_weekly_change_twd_100m": -738.89,
+        "total_limit_down_stocks": 100,
+        "taiex_turnover_twd_100m": 12297.62
       },
       "key_levels": {
-        "taiex_close": null,
-        "taiex_change_pts": null,
-        "taiex_change_pct": null,
-        "taiex_high": null,
-        "taiex_low": null,
-        "tsmc_2330_close": null,
-        "tsmc_2330_change_twd": null
+        "taiex_close": 38195.43,
+        "taiex_change_pts": -1926.92,
+        "taiex_change_pct": -4.8,
+        "taiex_high": 39983.91,
+        "taiex_low": 36681.9,
+        "tsmc_2330_close": 2150.0,
+        "tsmc_2330_change_twd": -80.0
       },
       "notes": {
-        "daily_structure_summary": "國安基金護盤攻防日，上市融資餘額單日大減約193億元，去槓桿持續進行",
-        "next_day_trigger_playbook": "追蹤融資餘額降幅與權值股支撐力道"
+        "daily_structure_summary": "開盤即最高後下殺，重挫1,926.92點（-4.80%）收38,195.43；外資現貨連8賣-1,236.55億、TX淨空加碼至105,709口、逆價差-72.43；融資-193.67億至4,341.38億、上市櫃跌停100、USD/TWD收33.126",
+        "next_day_trigger_playbook": "觀察PCE後外資賣壓與TX淨空能否收斂；守穩36,681.9且2330站穩2,150→喘息，失守則續壓"
       }
     },
     {
