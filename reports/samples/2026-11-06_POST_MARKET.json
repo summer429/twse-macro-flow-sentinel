@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-06",
+  "session": "POST_MARKET",
+  "is_settlement_day": false,
+  "data_quality": "VERIFIED",
+  "rates": {
+    "us10y_yield_pct": 4.86,
+    "us10y_daily_change_bps": 2
+  },
+  "fx": {
+    "usd_twd_close": 32.768,
+    "usd_twd_change_cents": -10.8
+  },
+  "institutional_flows": {
+    "foreign_spot_net_twd_100m": -911.88,
+    "foreign_spot_streak_days": -7,
+    "foreign_tx_net_oi_contracts": -99930,
+    "foreign_tx_oi_daily_change": -4279,
+    "futures_spot_basis_pts": -49.64
+  },
+  "credit_and_breadth": {
+    "margin_balance_twd_100m": 5340.53,
+    "margin_daily_change_twd_100m": -423.56,
+    "margin_weekly_change_twd_100m": -894.15,
+    "total_limit_down_stocks": 53,
+    "taiex_turnover_twd_100m": 13210.72
+  },
+  "key_levels": {
+    "taiex_close": 39701.64,
+    "taiex_change_pts": -1873.08,
+    "taiex_change_pct": -4.51,
+    "taiex_high": 40435.83,
+    "taiex_low": 37837.05,
+    "tsmc_2330_close": 2135.0,
+    "tsmc_2330_change_twd": -105.0
+  },
+  "notes": {
+    "daily_structure_summary": "盤中史上最大跌點下探37,837.05後收斂，終場-1,873.08點（-4.51%）收39,701.64失守4萬；外資現貨連7賣-911.88億、TX淨空加碼至99,930口、逆價差-49.64；融資單日-423.56億至5,340.53億、兩市跌停53、成交1.32兆",
+    "next_day_trigger_playbook": "觀察37,837.05低點是否守穩、外資賣壓與TX淨空能否收斂；收復40,000且融資踩踏減緩→喘息"
+  },
+  "_sources": {
+    "taiex_ohlc_turnover": "TWSE MI_INDEX / FMTQIK / MI_5MINS_HIST 20261106（開 38,915.76、高 40,435.83、低 37,837.05、收 39,701.64）",
+    "tsmc_2330": "TWSE STOCK_DAY / MI_INDEX 20261106",
+    "foreign_spot": "TWSE BFI82U 外資及陸資(不含外資自營商) 20261106 = -91,188,249,259 元；連賣：公開報導連 7 賣 → -7",
+    "foreign_tx_oi_basis": "永豐期貨／中央社：外資淨空 -99,930（日增空 4,279 → daily_change -4279）；近月結算 39,652 → 基差 -49.64",
+    "margin": "TWSE MI_MARGN 20261106 今日餘額 534,052,632 仟元；週變化對前週五 20261030 今日餘額 623,467,886 仟元",
+    "limit_down_tw_markets": "上市櫃合計 53（上市 24＋上櫃 29；breadthdaily／公開報導）",
+    "us10y": "U.S. Treasury Daily Treasury Par Yield Curve 2026-11-06 4.86；vs 2026-11-05 4.84 = +2 bp",
+    "usd_twd": "CBC NT$/US$ Closing Rate 2026/11/06 32.768；vs 11/05 32.876 = -10.8 分"
+  }
+}
